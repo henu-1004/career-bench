@@ -4,7 +4,7 @@
 
 취업을 준비하면서 제 사용 방식에 맞춰 만든 개인 도구 모음입니다. 직접 써보면서 불편한 부분이 생기면 손보고, 필요에 따라 실행 속도나 비용, 사용 편의를 조금씩 개선하고 있습니다.
 
-[CareerBench 프로젝트 홈](https://github.com/career-bench) · [잡보드 바로 열기](https://career-bench.github.io/job-board/) · [예상 아키텍처 · 2026.12.30 초안](https://github.com/henu-1004/career-bench/blob/main/docs/architecture-2026-12-30.md)
+[CareerBench 프로젝트 홈](https://github.com/career-bench) · [잡보드 바로 열기](https://career-bench.github.io/job-board/)
 
 ## 지금 하고 싶은 일
 
@@ -17,6 +17,26 @@
 ## 공고 하나에서 시작하기
 
 관심 있는 공고를 잡보드나 공개 검색에서 찾고, 카드에 표시된 기술 태그를 누르면 스터디덱에서 관련 항목을 볼 수 있습니다. [Java와 Spring Boot로 필터링된 화면](https://career-bench.github.io/study-deck/?skills=java,spring-boot)을 바로 열어볼 수도 있습니다.
+
+## 예상 아키텍처 · 2026.12.30 초안
+
+실선은 현재 연결이고, 점선은 앞으로 검토할 연결입니다.
+
+```mermaid
+flowchart LR
+    PersonalCollector["개인 잡 수집기 · 비공개"]
+    Board["잡보드<br/>Java/Spring 신입 공고 큐레이션"]
+    PublicCollector["공개 수집기<br/>공개 공고 수집·정리"]
+    PublicSearch["공개 공고 검색<br/>검색과 원문 확인"]
+    Study["스터디덱<br/>기술·코테·CS 학습"]
+    Apply["자소서랍 · 비공개<br/>지원서 준비"]
+
+    PersonalCollector -->|"잡보드용 공고 게시"| Board
+    PublicCollector -->|"별도로 수집한 공고"| PublicSearch
+    Board -->|"공고의 기술 태그"| Study
+    PublicSearch -->|"공고의 기술 태그"| Study
+    Board -.->|"관심 공고를 지원 준비에 참고"| Apply
+```
 
 ## 비공개 도구
 
