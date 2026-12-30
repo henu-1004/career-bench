@@ -4,7 +4,7 @@
 
 취업을 준비하면서 제 사용 방식에 맞춰 만든 개인 도구 모음입니다. 직접 써보면서 불편한 부분이 생기면 손보고, 필요에 따라 실행 속도나 비용, 사용 편의를 조금씩 개선하고 있습니다.
 
-[CareerBench 프로젝트 홈](https://github.com/career-bench) · [잡보드 바로 열기](https://career-bench.github.io/job-board/)
+[CareerBench 프로젝트 홈](https://github.com/career-bench) · [잡보드 바로 열기](https://career-bench.github.io/job-board/) · [예상 아키텍처 · 2026.12.30 초안](https://github.com/henu-1004/career-bench/blob/main/docs/architecture-2026-12-30.md)
 
 ## 지금 하고 싶은 일
 
