@@ -2,24 +2,18 @@
 
 **공고를 찾고, 필요한 기술을 익히고, 지원을 준비하는 취준 작업대.**
 
-[CareerBench Organization](https://github.com/career-bench)에서 개발하는 백엔드 취업 준비 도구를 모았습니다. 오늘 지원할 공고를 추리고 싶다면 **잡보드**, 기업 채용 페이지의 개발 공고를 찾아보고 싶다면 **공개 공고 검색**, 공고에서 본 기술을 공부하려면 **스터디덱**에서 시작하세요.
+Java/Spring 백엔드 취업을 준비하면서 제가 반복하던 일을 도구로 만들었습니다. 지금은 **제 기준과 사용 흐름에 맞춘 개인 프로젝트**입니다. 공고 수집·정리, 관심 공고 관리, 스킬별 학습 연결에 집중하고 있으며, 추천과 매칭은 아직 기술적으로 고도화하기 전 단계입니다.
 
-| 도구 | 이런 때 열어보세요 | 바로가기 |
+[CareerBench 프로젝트 홈](https://github.com/career-bench) · [잡보드 바로 열기](https://career-bench.github.io/job-board/)
+
+## 지금 하고 싶은 일
+
+| | 도구 | 열기 |
 | --- | --- | --- |
-| **잡보드** | Java/Spring 신입 공고를 추천 등급과 마감일로 훑고, 관심·지원 상태를 기록할 때 | [웹에서 보기](https://career-bench.github.io/job-board/) · [코드](https://github.com/career-bench/job-board) |
-| **공개 공고 검색** | 기업의 공개 채용 페이지 등에서 수집한 개발 공고를 검색하고 원문을 확인할 때 | [웹에서 보기](https://career-bench.github.io/job-collector-public/) · [코드](https://github.com/career-bench/job-collector-public) |
-| **스터디덱** | Java, SQL, 코딩 테스트, CS 면접을 주제별로 연습할 때 | [웹에서 보기](https://career-bench.github.io/study-deck/) · [코드](https://github.com/career-bench/study-deck) |
+| **지원할 곳 추리기** | **잡보드**에서 Java/Spring 신입 공고를 추천 등급과 마감일로 보고, 관심·지원 상태를 남깁니다. | [데모](https://career-bench.github.io/job-board/) · [코드](https://github.com/career-bench/job-board) |
+| **새 공고 더 찾아보기** | **공개 공고 검색**에서 기업 채용 페이지 등 별도 소스에서 모은 개발 공고를 검색하고 원문으로 이동합니다. | [데모](https://career-bench.github.io/job-collector-public/) · [수집 코드](https://github.com/career-bench/job-collector-public) |
+| **공고에 나온 기술 공부하기** | **스터디덱**에서 Java, SQL, 코딩 테스트, CS 면접을 연습합니다. | [데모](https://career-bench.github.io/study-deck/) · [코드](https://github.com/career-bench/study-deck) |
 
-## 공고에서 학습으로
+## 공고 하나에서 시작하기
 
-잡보드나 공개 공고 검색에서 관심 있는 공고를 찾아보세요. 카드에 표시된 `Java`나 `Spring Boot` 같은 기술 태그를 누르면 스터디덱에서 관련 학습 항목을 살펴볼 수 있습니다.
-
-## 공고 화면 두 곳의 차이
-
-**잡보드**는 지원 후보를 추리는 개인 큐레이션 보드입니다. Java/Spring 신입 기준의 추천 등급과 마감, 지원 상태를 한 화면에서 관리할 수 있습니다.
-
-**공개 공고 검색**은 별도로 수집한 개발 공고를 탐색하는 화면입니다. 공고 원문을 열 수 있고, 소스별 수집 설정과 정규화·중복 제거 과정은 코드에서 확인할 수 있습니다.
-
-## 지원 준비
-
-**자소서랍**은 지원 준비를 위한 개발 중 프로젝트입니다. 현재 코드는 비공개입니다.
+관심 있는 공고를 잡보드나 공개 검색에서 찾고, 카드에 표시된 기술 태그를 누르면 스터디덱에서 관련 항목을 볼 수 있습니다. [Java와 Spring Boot로 필터링된 화면](https://career-bench.github.io/study-deck/?skills=java,spring-boot)을 바로 열어볼 수도 있습니다.
