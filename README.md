@@ -6,9 +6,9 @@
 
 | 도구 | 이런 때 열어보세요 | 바로가기 |
 | --- | --- | --- |
-| **잡보드** | Java/Spring 신입 공고를 추천 등급과 마감일로 훑고, 관심·지원 상태를 기록할 때 | [웹에서 보기](https://henu-1004.github.io/job-board/) · [코드](https://github.com/henu-1004/job-board) |
+| **잡보드** | Java/Spring 신입 공고를 추천 등급과 마감일로 훑고, 관심·지원 상태를 기록할 때 | [웹에서 보기](https://career-bench.github.io/job-board/) · [코드](https://github.com/career-bench/job-board) |
 | **공개 공고 검색** | 기업의 공개 채용 페이지 등에서 수집한 개발 공고를 검색하고 원문을 확인할 때 | [웹에서 보기](https://career-bench.github.io/job-collector-public/) · [코드](https://github.com/career-bench/job-collector-public) |
-| **스터디덱** | Java, SQL, 코딩 테스트, CS 면접을 주제별로 연습할 때 | [웹에서 보기](https://henu-1004.github.io/study-deck/) · [코드](https://github.com/henu-1004/study-deck) |
+| **스터디덱** | Java, SQL, 코딩 테스트, CS 면접을 주제별로 연습할 때 | [웹에서 보기](https://career-bench.github.io/study-deck/) · [코드](https://github.com/career-bench/study-deck) |
 
 ## 공고에서 학습으로
 
